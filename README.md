@@ -9,7 +9,7 @@ High Acquisition Costs (CAC): Wasting budget by sending generic discounts to hig
 Customer Churn: Failing to detect high-value customers who are gradually slipping away (dormancy) until it's too late.
 
 Operational Friction: High order cancellation rates that disrupt supply chain and inventory management.
-🛠️ Advanced Feature Engineering (The Secret Sauce):
+Advanced Feature Engineering (The Secret Sauce):
 While traditional models rely solely on basic Recency, Frequency, and Monetary (RFM) metrics, this project engineered specialized behavioral features that significantly boosted the model’s business depth:
 
 PurchaseGap: Measures the average velocity and rhythm (in days) between a customer's transactions.
